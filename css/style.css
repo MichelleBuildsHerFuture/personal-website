@@ -1,0 +1,363 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #182536;
+    background: #f5f7fb;
+}
+
+header {
+    background: #182536;
+}
+
+nav {
+    max-width: 960px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    padding: 18px 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 960px;
+    margin: auto;
+    padding: 40px 24px;
+}
+
+h1 {
+    font-size: 2.3rem;
+    line-height: 1.2;
+}
+
+.hero {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background: white;
+    padding: 24px;
+    border: 1px solid #ccd5e0;
+    border-radius: 12px;
+}
+
+.eyebrow {
+    font-weight: bold;
+    color: #344f70;
+}
+
+.button {
+    display: inline-block;
+    background: #244f87;
+    color: white;
+    padding: 12px 20px;
+    margin: 8px 8px 8px 0;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+a:focus-visible {
+    outline: 3px solid #d17c00;
+    outline-offset: 4px;
+}
+
+footer {
+    padding: 20px 24px;
+    text-align: center;
+}
+
+@media (max-width: 700px) {
+    .hero, .cards {
+        grid-template-columns: 1fr;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+}
+
+
+/* Michelle's Elegant Pink Portfolio */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Arial", sans-serif;
+    background: #fff5f7;
+    color: #493b42;
+    line-height: 1.7;
+}
+
+/* Navigation */
+header {
+    background-color: #e8a0b8;
+    padding: 18px;
+}
+
+nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f6cbd8;
+}
+
+/* Main content */
+main {
+    max-width: 1000px;
+    margin: 35px auto;
+    padding: 25px;
+}
+
+h1, h2 {
+    color: #874b65;
+}
+
+h1 {
+    font-size: 2.3rem;
+}
+
+p {
+    font-size: 1.08rem;
+}
+
+/* Home page layout */
+.hero {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 25px;
+    align-items: center;
+}
+
+/* Cards */
+.card,
+.cards article {
+    background: #ffffff;
+    border: 1px solid #efd5df;
+    border-radius: 18px;
+    padding: 25px;
+    margin-bottom: 22px;
+    box-shadow: 0 5px 18px rgba(92, 53, 72, 0.08);
+}
+
+.cards {
+    display: grid;
+    gap: 20px;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background: #b76e8a;
+    color: #ffffff;
+    padding: 12px 24px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.2s ease;
+}
+
+.button:hover {
+    background: #874b65;
+    transform: translateY(-3px);
+}
+
+.button:focus-visible,
+nav a:focus-visible {
+    outline: 3px solid #d9a45b;
+    outline-offset: 4px;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 25px;
+    color: #874b65;
+    background: #fbe5ec;
+    margin-top: 35px;
+}
+
+/* Mobile layout */
+@media (max-width: 700px) {
+    .hero {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        padding: 18px;
+    }
+
+    h1 {
+        font-size: 1.9rem;
+    }
+
+    nav {
+        gap: 18px;
+    }
+}
+.profile-photo {
+   width: 200px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+/* About Me page background design */
+.about-page {
+    background-color: #f4dce5;
+    background-image: url("../images/profile.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    border: 18px solid #e8b9ca;
+    box-sizing: border-box;
+}
+ .about-page main > h1,
+.about-page main > p,
+.about-page main > section > p {
+    color: #ffffff;
+    text-shadow: 2px 2px 5px #000000;
+}
+
+.about-page main > h1 {
+    font-size: 2.2rem;
+}
+
+.about-page .card {
+    padding: 18px;
+    background: #f8dce8;
+}
+
+.about-page .card h2 {
+    font-size: 1.2rem;
+}
+
+.about-page .card p {
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+.about-page main > p {
+    color: white !important;
+    text-shadow: 2px 2px 5px black;
+}
+.home-page {
+    background-color: #f4dce5;
+}
+
+
+
+.home-page main h1,
+.home-page main > p {
+    color: white !important;
+    text-shadow: 2px 2px 5px black;
+}
+.home-page main p {
+    color: white !important;
+    text-shadow: 2px 2px 5px black;
+}
+
+.home-page .card p {
+    color: #333333 !important;
+    text-shadow: none;
+}
+.home-page main h1 {
+    color: white !important;
+    text-shadow: 2px 2px 5px black;
+}
+.home-page main h1 {
+    color: #c2185b !important;
+    text-shadow: 0 0 5px #ffffff, 0 0 10px #f8c8dc;
+}
+/* Pink Learn About Me button */
+.home-page .button {
+    background-color: #e75480 !important;
+    color: white !important;
+    border: 2px solid #ffb6d9;
+}
+
+/* Pink My Next Step card */
+.home-page .card {
+    background-color: #f8c8dc !important;
+    border: 2px solid #e8a0b8;
+}
+
+.home-page .card h2 {
+    color: #c2185b !important;
+}
+
+.home-page .card p {
+    color: #663344 !important;
+}
+.home-page footer {
+    color: #c2185b !important;
+    text-shadow: 0 0 5px #ffffff, 0 0 10px #f8c8dc;
+    font-weight: bold;
+}
+
+/* Home page nursing photo */
+.home-page .hero {
+    display: grid;
+    grid-template-columns: minmax(250px, 1fr) minmax(360px, 1.3fr) minmax(250px, 1fr);
+    align-items: center;
+    gap: 24px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 24px;
+}
+
+.home-photo {
+    display: block;
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 18px;
+}
+.home-page main h1 {
+    font-size: 1.8rem;
+}
+.about-page .card {
+    background-color: #f8c8dc !important;
+    border: 2px solid #e8a0b8;
+}
